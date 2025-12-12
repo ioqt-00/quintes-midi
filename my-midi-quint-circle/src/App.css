@@ -1,0 +1,54 @@
+/* Style global */
+body {
+  background: #111;
+  color: #ddd; /* Texte clair lisible */
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container principal */
+.app {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Titre */
+h1 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+/* Dropdown */
+.dropdown-label {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.dropdown {
+  margin-left: 0.5rem;
+  padding: 0.4rem;
+  font-size: 1rem;
+  background: #222;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+}
+
+/* Notes affichées */
+.note-info {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* Panels layout */
+.menus-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
